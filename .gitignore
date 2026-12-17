@@ -1,3 +1,3 @@
-# Model is staged locally for verification; add only after final publication approval.
+# Model is tracked only in this separate, approved public validation repository.
 models/air-air/japanese-hubert-base-phoneme-ctc-v4-ONNX/onnx/model_q4.onnx
 *.log
