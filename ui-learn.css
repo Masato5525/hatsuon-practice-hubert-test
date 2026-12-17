@@ -1,0 +1,13 @@
+#learnScreen #lesson{max-width:760px}
+#learnScreen .learnKey{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:12px 0}
+#learnScreen .learnKey h3{grid-column:1/-1;margin:0}
+#learnScreen .learnKeyItem{background:#eff7f5;border:1px solid #d9e4e6;border-radius:9px;padding:9px 11px;line-height:1.5}
+#learnScreen .learnKeyItem strong{display:block;color:#076a45}
+#learnScreen .learnAction{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:12px 0 16px}
+#learnScreen .learnAction button{background:#087c78;color:white;border-color:#087c78;min-height:48px;font-weight:700}
+#learnScreen .learnAction small{display:block;width:100%}
+#learnScreen .learnMore,#learnScreen .learnResources{max-width:760px;margin:12px auto;background:#fff;border:1px solid #d9e4e6;border-radius:10px;padding:10px 12px}
+#learnScreen .learnMore summary,#learnScreen .learnResources summary{cursor:pointer;font-weight:700;min-height:36px}
+#learnScreen .learnResources>.panel{margin-top:12px}
+#learnScreen #lesson>.animTile{margin:12px 0}
+@media(max-width:600px){#learnScreen .learnKey{grid-template-columns:1fr 1fr;gap:6px}#learnScreen .learnKeyItem{padding:7px;font-size:13px}#learnScreen .learnKeyItem strong{font-size:13px}}

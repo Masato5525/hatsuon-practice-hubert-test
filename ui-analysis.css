@@ -1,0 +1,19 @@
+#analysisScreen #analysisPanel{max-width:800px;margin:auto}
+#analysisOverview{border:1px solid #b9d9d5;border-radius:12px;background:#f2faf8;padding:12px;margin:12px 0}
+#analysisOverview h3{margin:0 0 8px}
+#analysisOverview dl{margin:0;display:grid;gap:8px}
+#analysisOverview dl>div{padding:7px 0;border-top:1px solid #d6e8e4}
+#analysisOverview dt{font-weight:700;color:#17665f}
+#analysisOverview dd{margin:2px 0 0;line-height:1.55}
+#analysisMainGraph{margin:14px 0}
+#analysisMainGraph>h3{margin:0 0 8px}
+#analysisMainGraph #vowelMap{margin:0 auto}
+#analysisMainGraph #mapPlot{margin:12px 0}
+#analysisMainGraph #mapPlot svg{display:block}
+#analysisMainGraph .analysisMore{margin-top:12px}
+#analysisPanel .analysisMore{border:1px solid #d9e4e6;border-radius:10px;padding:10px 12px;margin:12px 0;background:#fff}
+#analysisPanel .analysisMore summary{font-weight:700;cursor:pointer;min-height:36px}
+#analysisPanel #analysisActions{margin:18px 0 4px}
+#analysisPanel #analysisActions button{min-height:48px}
+#analysisPanel[data-mode=simple] #analysisDetails{display:none}
+@media(max-width:600px){#analysisOverview{padding:10px}#analysisPanel #analysisActions{display:grid;grid-template-columns:1fr}#analysisPanel #analysisActions button{width:100%}}

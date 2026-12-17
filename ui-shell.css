@@ -1,0 +1,17 @@
+body{padding-bottom:calc(76px + env(safe-area-inset-bottom))}
+header{padding-top:max(12px,env(safe-area-inset-top));padding-bottom:12px}header p,header .quickLinks{display:none}
+.screenNav{position:fixed;z-index:50;inset:auto 0 0;margin:0;max-width:none;padding:6px max(6px,env(safe-area-inset-right)) calc(6px + env(safe-area-inset-bottom)) max(6px,env(safe-area-inset-left));display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:2px;background:#fff;border-top:1px solid #d9e4e6;box-shadow:0 -3px 16px #182b3917}
+.screenNav button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;min-width:0;min-height:56px;padding:3px 1px;border:0;border-radius:9px;background:transparent;color:#425965;font-size:12px;line-height:1.3}
+.screenNav button svg{width:22px;height:22px;flex:none}
+.screenNav button.active{background:#e8f5f1;color:#076a45;font-weight:700}
+.screenNav button:focus-visible{outline:3px solid #e99c2c;outline-offset:-3px}
+#homeScreen,#learnScreen,#analysisScreen{max-width:1140px;margin:auto;padding:20px}
+#recordScreen,#historyScreen{padding-bottom:20px}
+#learnScreen #lesson{max-width:900px;margin:auto}
+.homeFocus{max-width:760px;margin:0 auto 14px;text-align:center}
+.homeFocus h2{margin-bottom:2px}.homeFocusLetter{font-size:clamp(56px,13vw,84px);line-height:1.1;font-weight:700;color:#076a45;margin:8px 0}.homeFocusNote{margin:0 0 12px}.homeStart{background:#087c78;color:#fff;border-color:#087c78;min-height:48px;padding:10px 22px;font-weight:700}.homeStart:hover{background:#076a68;color:#fff}
+.homeLast{margin:14px 0 0;color:#516573;font-size:14px}
+#homeScreen #kanaSelector{max-width:760px;margin:auto}.homeExtra{margin-top:16px;border-top:1px solid #d9e4e6;padding-top:12px}.homeExtra summary{cursor:pointer;font-weight:600}.homeExtra button{margin-top:10px}
+@media(max-width:600px){#homeScreen,#learnScreen,#analysisScreen{padding:12px}header{padding-bottom:16px}.screenNav button{min-height:54px}}
+@media(max-width:350px) and (max-height:650px){#livePanel.is-live #livePlot{max-width:210px}}
+@media(max-width:350px){header h1{font-size:21px}}

@@ -1,0 +1,8 @@
+#livePanel{scroll-margin-top:8px}#livePlot{position:relative;max-width:520px;margin:auto}#livePlot svg{width:100%;height:auto;display:block}#livePlot circle[data-current]{fill:#d22542;stroke:#fff;stroke-width:3;filter:drop-shadow(0 0 2px #4b0815)}#livePlot circle[data-current][data-held="true"]{fill:#a64a59;stroke-dasharray:3 2}#livePlot circle[data-study]{opacity:.55}#livePanel:has(#liveStop:not(:disabled)){min-height:min(90vh,760px)}#liveStatus{height:3.5em;overflow-y:auto;overscroll-behavior:contain}@media(max-width:420px){#livePanel{padding:10px}#livePanel .tools button{min-height:48px}}
+#livePlot circle[data-representative]{fill:#fff;stroke:#d22542;stroke-width:4}#liveFinal{font-weight:700;color:#8a1b32}#liveFinal:empty{display:none}
+
+#livePast{width:19px;height:19px;vertical-align:middle;accent-color:#087c78}#livePastStatus{font-size:14px}#liveAdvice{font-weight:700;line-height:1.5;background:#eff7f5;padding:10px;border-radius:10px;height:8em;overflow-y:auto;overscroll-behavior:contain}#livePlot [data-trail]{fill:none;stroke:#824295;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}#livePlot [data-past]{fill:#fff;stroke:#475569;stroke-width:2}#livePlot [data-i-range]{fill:#2159a0;fill-opacity:.10;stroke:#2159a0;stroke-width:2;stroke-dasharray:5 4}
+
+@media(max-width:420px){#livePanel.is-live .liveIntro,#livePanel.is-live #livePastStatus{display:none}#livePanel.is-live #livePlot{max-width:270px}#livePanel.is-live p{margin:6px 0}#livePanel.is-live h2{margin:0 0 6px}}
+
+@media(max-width:420px){#livePanel .tools{display:flex;flex-wrap:nowrap;gap:6px}#livePanel .tools button{flex:1;min-width:0;font-size:12px;padding:8px 4px;white-space:nowrap}}

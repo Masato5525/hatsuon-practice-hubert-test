@@ -1,0 +1,16 @@
+#historyScreen .panel{display:flex;flex-direction:column;gap:12px}
+#historyScreen .panel>h2{margin-bottom:0}
+#historyScreen .tools{align-items:end}
+.historyDate{display:flex;flex-direction:column;gap:4px;font-weight:600}
+.historyDate input{font:inherit;padding:8px;min-height:44px;max-width:160px;border:1px solid var(--line);border-radius:8px}
+.historyOverview{padding:14px;background:#edf6f4;border-radius:12px}
+.historyOverview p{margin:0}.historyTotals{font-size:1.1rem;font-weight:700}.historyCounts{margin-top:8px!important;line-height:1.7}
+#recordList .recordingItem[hidden]{display:none!important}
+#historyPlayer:not([src]){display:none}
+#historyPlaying:empty{display:none}
+.historyTrend{padding:14px;border:1px solid var(--line);border-radius:12px}
+.historyTrend h3{margin:0 0 8px}.historyTrend p{margin:6px 0}
+.historyTrendTable{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}.historyTrendTable th,.historyTrendTable td{padding:8px;border-bottom:1px solid var(--line);text-align:left}
+.historyStorage{border-top:1px solid var(--line);padding-top:12px}.historyStorage summary{cursor:pointer;font-weight:700;min-height:44px}
+@media(max-width:420px){#historyScreen{padding:12px}.historyDate{flex:1;min-width:120px}.historyDate input{width:100%}}
+@media(max-width:350px){.historyDate{flex-basis:100%}.historyDate input{max-width:none}}

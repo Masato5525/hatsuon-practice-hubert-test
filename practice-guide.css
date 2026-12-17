@@ -1,0 +1,50 @@
+#voiceCue{scroll-margin-top:8px;border-radius:18px;padding:12px;text-align:center;background:#e9f6f4;color:#125f5b;border:2px solid #b1dbd7;margin-top:12px}
+#voiceCue[data-phase=speak]{color:white;background:#07695f;border-color:#07695f}
+#voiceCue[data-phase=rest],#voiceCue[data-phase=done]{background:#fff4d8;color:#754103;border-color:#eac679}
+#cueLetter{display:block;font-size:clamp(68px,13svh,110px);line-height:1.14;font-weight:800}
+#cueAction{font-size:clamp(16px,4.8vw,22px);display:block;line-height:1.5}
+#cueNext{font-size:15px;display:block}
+#cueProgress{width:95%;height:14px;accent-color:#ffcf6b}
+#seqPrompt{max-width:400px;margin:0 auto 5px}
+#voiceCue #seqPrompt b{color:inherit;background:transparent;border:1px solid currentColor;border-radius:9px;padding:2px 0}
+#voiceCue #seqPrompt [aria-current=true]{color:#153843;background:#ffe6a0;outline:2px solid currentColor}
+#recordScreen #recordStatus{font-size:18px;margin:7px 0;min-height:1.6em;line-height:1.45;text-align:center}
+#recordScreen #recordWave{height:clamp(48px,10svh,92px);display:block}
+#recordScreen #elapsed{margin:2px 0;text-align:center;font-size:14px}
+#recordScreen #recordTime{font-size:19px}
+#recButtons{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:3px 0}
+#recButtons button{padding:8px 4px;min-height:46px}
+#recButtons #recordAgain{grid-column:1/-1}
+#recButtons #recordAgain:disabled{display:none}
+#recordStop:not(:disabled){background:#a13529;color:white}
+#analysisModes{display:flex;border-radius:14px;background:#eaf1f1;padding:4px;margin:10px 0;gap:4px}
+#analysisModes button{flex:1;border:0;min-height:44px;padding:6px 2px;font-size:clamp(14px,4vw,17px);color:#395761;background:transparent}
+#analysisModes [aria-pressed=true]{background:#086b64;color:white}
+#analysisPanel[data-mode=simple] .detailOnly,#analysisPanel[data-mode=detail] .simpleOnly,
+#analysisPanel[data-mode=simple] #seqSummary,#analysisPanel[data-mode=simple] #mapDetail strong,
+#analysisPanel[data-mode=simple] #mapDetail small,#analysisPanel[data-mode=simple] #studyValues{display:none}
+#simpleReport{padding:14px;border:1px solid #c5e2dd;border-radius:16px;background:#f4faf9;margin:12px 0}
+#simpleReport h3{margin:0 0 10px}
+#simpleReport p{margin:8px 0;font-size:14px}
+#simpleReport dt{font-size:14px;font-weight:700;color:#17665f}
+#simpleReport dd{margin:0 0 10px}
+#simpleSounds>div{display:flex;align-items:center;gap:12px;padding:10px 0;border-top:1px solid #cfe5e1;line-height:1.55}
+#simpleSounds b{background:#136960;border-radius:50%;flex:none;color:white;width:38px;height:38px;line-height:38px;text-align:center;font-size:21px}
+#simpleTime{font-size:22px;font-weight:700}
+#detailHelp{padding:12px;border-left:4px solid #087c78;background:#eef6f6;margin:12px 0}
+#detailHelp p{margin:4px 0}
+@media(max-height:500px) and (orientation:landscape){
+ #capturePanel{display:grid;grid-template-columns:1fr 1fr;gap:0 10px;align-items:center}
+ #capturePanel #voiceCue{grid-row:1/5;margin:0}
+ #capturePanel #cueLetter{font-size:54px}
+ #capturePanel #recordWave{height:44px}
+}
+
+.autoOptions,#quickResult{background:#edf8f6;color:#124844;border-radius:14px;padding:12px;margin:12px 0;scroll-margin-top:12px}
+.autoOptions label{display:flex;align-items:center;gap:10px;min-height:44px;font-weight:700;cursor:pointer}
+.autoOptions input[type=checkbox]{width:21px;height:21px;flex:none;accent-color:#087c78}
+.autoOptions small,#quickStatus{display:block;line-height:1.6}
+#quickResult .tools{margin-top:8px;flex-wrap:wrap}
+#quickResult [hidden],#quickResult[hidden]{display:none}
+
+#nextPractice{margin:14px 0;padding:14px;border:1px solid #c5e2dd;border-radius:14px;background:#f4faf9}#nextPractice .tools{flex-wrap:wrap}#nextPractice small{display:block;margin-top:10px}#nextPractice[hidden]{display:none}

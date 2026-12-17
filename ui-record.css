@@ -1,0 +1,22 @@
+#recordScreen .recordTarget{margin:6px 0;padding:7px 10px;background:#eff7f5;border-radius:10px}
+#recordScreen .recordIntro{margin:4px 0 10px}
+#recordScreen .recordTarget strong{display:block;font-size:21px;color:#076a45}
+#recordScreen .recordTarget p{margin:2px 0}
+#recordScreen #capturePanel #livePanel{border:1px solid #d9e4e6;margin:12px 0;padding:10px}
+#recordScreen #capturePanel #livePanel.is-shared #liveHeading{display:none}
+#recordScreen #capturePanel #livePanel.is-shared>.tools,#recordScreen #capturePanel #livePanel.is-shared>.liveIntro,#recordScreen #capturePanel #livePanel.is-shared>p:not([id]),#recordScreen #capturePanel #livePanel.is-shared>label,#recordScreen #capturePanel #livePanel.is-shared>#livePastStatus{display:none}
+#recordScreen #capturePanel #livePanel.is-shared #livePlot{max-width:250px}
+#recordScreen #recordTime{font-weight:700}
+#recordScreen .recordMetrics{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:5px 0}
+#recordScreen .recordMetrics #recordStatus,#recordScreen .recordMetrics #elapsed{margin:0;text-align:left}
+#recordScreen .recordMetrics #recordStatus{min-height:0;flex:1}
+#recordScreen.recordI:not([data-state="countdown"]) #voiceCue{display:none}
+#recordScreen #voiceCue{padding:6px;margin:7px 0;border-radius:11px}
+#recordScreen #cueLetter{font-size:clamp(48px,8svh,70px)}
+#recordScreen #cueAction{font-size:16px}
+#recordScreen #previewBox{margin:14px 0;padding:12px;border:1px solid #d9e4e6;border-radius:10px}
+#recordScreen #saveAndAnalyze{background:#087c78;border-color:#087c78;color:white;font-weight:700}
+#recordScreen .recordSettings{margin:14px 0;border:1px solid #d9e4e6;border-radius:10px;padding:10px 12px}
+#recordScreen .recordSettings summary{font-weight:700;cursor:pointer;min-height:36px}
+#recordScreen .recordSettings>*:not(summary){margin-top:10px}
+@media(max-width:420px){#recordScreen #capturePanel #livePanel.is-shared #livePlot{max-width:215px}#recordScreen #capturePanel #livePanel.is-shared #liveAdvice{height:5.5em}}

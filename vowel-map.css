@@ -1,0 +1,64 @@
+#vowelMap{margin:16px auto;padding:clamp(9px,2vw,20px);max-width:660px;background:white;border:1px solid #bad4d5;border-radius:16px}
+#vowelMap h3{margin:0;font-size:1.2rem}
+#vowelMap p{margin:7px 0;font-size:14px}
+#mapFilters{display:grid;grid-template-columns:repeat(5,1fr);gap:5px;margin-top:12px}
+#mapFilters button{border:2px solid var(--tone);padding:4px 0;min-height:44px;background:white;color:var(--tone);font-size:18px}
+#mapFilters button[aria-pressed=true]{background:var(--tone);color:white}
+#mapFilters button[aria-pressed=false]{border-style:dashed;text-decoration:line-through}
+.mapOptions{display:flex;flex-wrap:wrap;gap:0 16px}
+.mapOptions label{display:flex;align-items:center;min-height:44px;cursor:pointer;font-size:15px}
+#vowelMap input{width:19px;height:19px;accent-color:#087c78;margin:0 6px 0 0}
+#mapState{color:#28545b;font-weight:600}
+#mapPlot{position:relative;max-width:520px;margin:auto;isolation:isolate}
+#mapPlot svg{display:block;width:100%;height:auto}
+#mapPoints button{position:absolute;transform:translate(-50%,-50%);padding:0;width:29px;height:29px;min-height:0;min-width:0;border-radius:50%;font-size:15px;line-height:1;background:white;color:var(--tone);border:2px solid var(--tone);font-weight:700;touch-action:manipulation}
+#mapPoints .current{background:var(--tone);color:white;z-index:1}
+#mapPoints .reference{border-style:dashed}
+#mapPoints .reference::after{content:'※';position:absolute;top:-9px;right:-9px;font-size:13px;background:#fff0c8;color:#663b00;border:1px solid #936113;border-radius:50%;width:16px;line-height:16px}
+@media(max-width:420px){#mapPlot svg text{font-size:15px}}
+#mapPoints [aria-pressed=true]{outline:2px solid #162e39;outline-offset:2px;z-index:2}
+#mapPoints button:focus-visible{outline:3px solid #1457cb;outline-offset:3px;z-index:3}
+#mapList{display:block;width:100%;max-width:100%;font-size:16px;min-height:44px;padding:5px}
+#mapDetail{background:#edf6f5;padding:12px;border-radius:10px;margin:10px 0;overflow-wrap:anywhere}
+#mapDetail strong{display:block;color:#125c59;font-size:17px}
+#mapDetail small{display:block}
+#mapDetail:empty{display:none}
+#studyDots{pointer-events:none}
+#studyDots span{position:absolute;transform:translate(-50%,-50%);width:9px;height:9px;background:#55657d;border:1px solid white;border-radius:50%}
+#studyDots .center{width:21px;height:21px;border:6px double #152840;background:white}
+#studyPanel{margin:12px 0;padding:12px;background:#f2f5fb;border-radius:12px;overflow-wrap:anywhere}
+#studyPanel summary{cursor:pointer;padding:8px 0}
+#studyValues{font-variant-numeric:tabular-nums;white-space:pre-line}
+#vowelMap .tools button{min-height:44px}
+#sequencePanel{background:#f5faf9;border:1px solid #bad4d5;border-radius:14px;padding:10px;margin:14px 0}
+#sequencePanel p{font-size:14px;margin:6px 0}
+#analysisPanel #seqWave{height:105px;margin:0}
+#seqChoices,.seqFields,#seqPrompt{display:flex;gap:5px;margin:8px 0}
+#seqChoices button,.seqFields label,#seqPrompt b{flex:1;min-width:0;text-align:center;padding:6px 0}
+#seqChoices button[aria-pressed=true],#seqPrompt b{background:#086960;color:white;border-radius:9px}
+#seqEditor{min-width:0;border:1px solid #bad4d5;border-radius:10px;padding:9px}
+#seqEditor input{display:block;width:100%;padding:6px}
+#seqSummary button{display:block;text-align:left;width:100%;font-size:14px;margin-top:6px;white-space:normal}
+#seqSummary button[aria-pressed=true]{border:2px solid #087c78;background:#e1f3f0;color:#124f49}
+
+#pairPanel{border-bottom:1px solid #bad4d5;padding:4px 0 18px;margin-bottom:18px;line-height:1.6}
+#pairStatus{display:block;margin:10px 0;color:#105d58}
+#pairCounts{display:grid;grid-template-columns:repeat(5,1fr);gap:4px}
+#pairCounts span{border-radius:8px;text-align:center;padding:6px 0;background:#eef1f5;font-size:13px}
+#pairCounts .included{background:#d5f3ec;color:#104f49;font-weight:700}
+#pairPanel small{display:block;color:#46576b;margin-top:10px}
+#pairActions{flex-wrap:wrap}
+#pairActions button,#pairDetails summary{min-height:44px;cursor:pointer}
+#pairDetails summary{padding-top:10px}
+#pairPlot>div{display:grid;grid-template-columns:3.4em 1fr 3.2em;align-items:center;gap:8px;min-height:32px;font-size:15px;font-variant-numeric:tabular-nums}
+#pairPlot span,#pairPlot i{display:block;border-radius:6px;background:#e8eef2;height:10px}
+#pairPlot i{background:#16736d}
+#pairHz{white-space:pre-line;font-variant-numeric:tabular-nums}
+
+#pairKey{margin:10px 0;padding:10px;background:#eff8f6;color:#124844;border-radius:10px;font-size:14px;font-weight:700}
+#pairKey div{display:flex;align-items:center;gap:10px;min-height:28px}
+#pairKey span{width:24%;max-width:90px;flex:none}
+#pairKey span::before{content:"";display:block;background:#16736d;border-radius:6px;height:10px}
+#pairKey div+div span::before{width:30%}
+
+#previousComparison{margin:12px 0;padding:12px;border:1px solid #bad4d5;border-radius:12px;background:#f4faf9}#previousComparison[hidden]{display:none}#previousComparison dl{display:grid;grid-template-columns:auto 1fr;gap:4px 12px}#previousComparison dt{font-weight:700}#previousComparison dd{margin:0}#previousComparison small{display:block;line-height:1.5}
